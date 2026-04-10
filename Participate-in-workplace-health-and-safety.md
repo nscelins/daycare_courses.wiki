@@ -1,1 +1,1 @@
-Participate in workplace health and safety
+Some places use the terminology "workplace health and safety", while some others use "occupational health and safety"
