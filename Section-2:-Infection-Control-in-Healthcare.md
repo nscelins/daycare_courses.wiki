@@ -21,6 +21,7 @@ Policies and procedures should include:
 
 **Rights and Responsibilities**
 
+**Responsibilities**
 Persons conducting a business or undertaking (**PCBU**)
 * Must eliminate if possible or minimise risks so far as is reasonably practicable.
 * Must consult with workers about how safety is managed.
@@ -39,3 +40,6 @@ Persons conducting a business or undertaking (**PCBU**)
 * Must wear PPE provided.
 * Must report any risks to safety
 
+**Rights of Employees**
+* Employers must provide and maintain a safe work environment and work systems.
+* Consulting with workers on how WHS is managed in the workplace (by establishing WHS committees or nominating WHS representatives)
