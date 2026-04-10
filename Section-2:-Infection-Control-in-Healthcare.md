@@ -44,3 +44,12 @@ Persons conducting a business or undertaking (**PCBU**)
 **Rights of Employees**
 * Employers must provide and maintain a safe work environment and work systems.
 * Consulting with workers on how WHS is managed in the workplace (by establishing WHS committees or nominating WHS representatives)
+
+Examples how responsibilities are set:
+
+• Use of alcohol rubs and sanitisation products
+• Hand hygiene procedures
+• Processes for handling sharps
+• Housekeeping, disinfection and cleaning procedures
+• Use of personal protective equipment (PPE)
+• Risk management procedures
