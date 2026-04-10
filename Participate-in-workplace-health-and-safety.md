@@ -3,3 +3,4 @@ Some places use the terminology "workplace health and safety", while some others
 workplace, and also is impacted by work activities.
  * Includes employees, contractors, volunteers, clients, customers and
 visitors.
+ * Responsibility for WHS is shared between all parties involved.
