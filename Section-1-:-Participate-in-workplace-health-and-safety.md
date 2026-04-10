@@ -36,6 +36,10 @@ Under the Work Health and Safety Act 2011 (Cwlth).
 Provide practical advice on how to manage specific risks in order to meet WHS standards outlined in legislation.
 https://www.comcare.gov.au/scheme-legislation/whs-act/codes-of-practice
 
+Commonly used codes of practice:
+Health and Safety Code of Practice 2015 - Manage Work Health and Safety Risks
+Work Health and Safety Code of Practice 2015 - First Aid in the Workplace
+Work Health and Safety Code of Practice 2015 - Hazardous Manual Tasks
 
 
 
