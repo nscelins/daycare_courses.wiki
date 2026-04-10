@@ -13,3 +13,8 @@ Policies and procedures should include:
 • Processes for identifying, reporting and addressing risks and hazards
 • Staff WHS training and induction processes
 • Site or organisation-specific information (for example, details on how to manage specific risks or hazards or how to use and maintain specific equipment)
+
+**Procedures will ensure that you know**:
+• What is expected of you
+• The rules and guidelines for decision-making in routine situations
+• What response is clear and consistent across the organisation when dealing with situations
