@@ -22,6 +22,7 @@ Policies and procedures should include:
 **Rights and Responsibilities**
 
 **Responsibilities**
+
 Persons conducting a business or undertaking (**PCBU**)
 * Must eliminate if possible or minimise risks so far as is reasonably practicable.
 * Must consult with workers about how safety is managed.
