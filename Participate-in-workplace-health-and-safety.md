@@ -4,5 +4,10 @@ workplace, and also is impacted by work activities.
  * Includes employees, contractors, volunteers, clients, customers and
 visitors.
  * Responsibility for WHS is shared between all parties involved.
- * Each state and territory have their own
+
+How is it executed?
+
+* Each state and territory have their own
 legislation regarding WHS as well as their own regulator. 
+* Regulators are responsible for regulating and enforcing
+WHS safety within their own jurisdiction.
