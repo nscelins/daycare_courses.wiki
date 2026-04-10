@@ -5,7 +5,7 @@ workplace, and also is impacted by work activities.
 visitors.
  * Responsibility for WHS is shared between all parties involved.
 
-How is it executed?
+**How is it executed?**
 
 * Each state and territory have their own
 legislation regarding WHS as well as their own regulator. 
