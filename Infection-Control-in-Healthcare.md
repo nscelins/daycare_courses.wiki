@@ -4,3 +4,12 @@ Those working in healthcare and community service settings need to be aware of t
 **Institutions working on setting guidelines** 
 The National Health and Medical Research Council
 Australian Commission on Safety and Quality in Healthcare 
+
+**Workplace Health and Safety Policies and Procedures**
+The employer is obliged to develop policies and procedures to address WHS issues. 
+
+Policies and procedures should include:
+• Methods for consulting with employees regarding WHS representation and risk management.
+• Processes for identifying, reporting and addressing risks and hazards
+• Staff WHS training and induction processes
+• Site or organisation-specific information (for example, details on how to manage specific risks or hazards or how to use and maintain specific equipment)
