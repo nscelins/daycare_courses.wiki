@@ -25,7 +25,7 @@ Western Australia          Work Health and Safety Act 2020 (WA)                 
 The key aims for WHS legislation are to:
 • Protect the health, safety and well-being of persons at work.
 • Eliminate risks to health, safety and the wellbeing of persons at work and the public.
-• Ensure that employers and workers collaborate on issues a昀昀ecting workplace health and safety.
+• Ensure that employers and workers collaborate on issues affecting workplace health and safety.
 • Assist employers in achieving a healthy and safe workplace.
 
                    
