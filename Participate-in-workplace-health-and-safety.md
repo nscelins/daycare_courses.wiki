@@ -28,8 +28,8 @@ The key aims for WHS legislation are to:
 • Ensure that employers and workers collaborate on issues affecting workplace health and safety.
 • Assist employers in achieving a healthy and safe workplace.
 
-                   
-
+**Worker**                 
+The Work Health and Safety Act 2011 (Cwlth) uses the term ‘worker’ to encompass all people who carry out work or impacted with work in any capacity. 
 
 
 
