@@ -32,8 +32,9 @@ The key aims for WHS legislation are to:
 The Work Health and Safety Act 2011 (Cwlth) uses the term ‘worker’ to encompass all people who carry out work or impacted with work in any capacity. 
 
 **Codes of Practice** 
-
-
+Under the Work Health and Safety Act 2011 (Cwlth).
+Provide practical advice on how to manage specific risks in order to meet WHS standards outlined in legislation.
+https://www.comcare.gov.au/scheme-legislation/whs-act/codes-of-practice
 
 
 
