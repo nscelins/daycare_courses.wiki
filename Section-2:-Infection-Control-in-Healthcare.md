@@ -26,3 +26,16 @@ Persons conducting a business or undertaking (**PCBU**)
 * Must consult with workers about how safety is managed.
 * Must put in place procedures for hazard and incident reporting
 
+**Officers (for example, company directors)**
+* Must ensure that PCBU is complying with WHS acts and regulations.
+* Must maintain an understanding of business and WHS requirements.
+
+**Designers, manufacturers and suppliers**
+* Must ensure that their products are free of risks to health and safety.
+
+**Workers**
+* Must take reasonable care for themselves and others.
+* Must comply with WHS procedures.
+* Must wear PPE provided.
+* Must report any risks to safety
+
