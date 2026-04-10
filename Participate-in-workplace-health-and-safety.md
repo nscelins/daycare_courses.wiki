@@ -18,20 +18,20 @@ NSW                        Work Health and Safety Act 2011 (NSW)                
 Northern Territory         Work Health and Safety (National Uniform Legislation) Act 2011 (NT)       NT WorkSafe
 Queensland                 Work Health and Safety Act 2011 (QLD)                                     Workplace Health and Safety Queensland
 South Australia            Work Health and Safety Act 2012 (SA)                                      SafeWork SA
+Tasmania                   Work Health and Safety Act 2012 (TAS)                                     WorkSafe Tasmania
+Victoria                   Occupational Health and Safety Act 2004 (VIC)                             WorkSafe Victoria
+Western Australia          Work Health and Safety Act 2020 (WA)                                      WorkSafe WA
+
+                   
 
 
 
 
-Tasmania
-Work Health and Safety Act
-2012 (TAS)
-WorkSafe Tasmania
-Victoria
-Occupational Health and Safety
-Act 2004 (VIC)
-WorkSafe Victoria
-Western
-Australia
-Work Health and Safety Act
-2020 (WA)
-WorkSafe WA
+
+
+
+
+
+
+
+
